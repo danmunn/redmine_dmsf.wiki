@@ -1,2 +1,2 @@
-h1. This page will - sooner or later - contain the documentation for the DMSF plugin
+This page will - sooner or later - contain the documentation for the DMSF plugin
 asdf
