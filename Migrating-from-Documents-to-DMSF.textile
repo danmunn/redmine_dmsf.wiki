@@ -1,8 +1,4 @@
-.
-
-h1. Migrating from Documents to DMSF
-
-*Create a backup before you begin*
+*IMPORTANT: Please create a backup before you begin*
 
 The plugin provides a rake task to migrate from the default Redmine Documents module to DMSF.
 Usage: @rake redmine:dmsf_convert_documents RAILS_ENV="production"@
