@@ -1,2 +1,8 @@
-This page will - sooner or later - contain the documentation for the DMSF plugin
-asdf
+.
+
+h1. Documentation for the DMSF plugin
+
+h2. A work in progress by jniggemann
+
+*Please edit this page as you see fit, but preserve the overall structure*
+
