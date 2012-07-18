@@ -4,4 +4,6 @@
 
 [[Features and screenshots|Features]]
 
+[[Compatibility]]
+
 [[Migrating from Documents to DMSF]]
