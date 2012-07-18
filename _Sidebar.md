@@ -6,4 +6,10 @@
 
 [[Compatibility]]
 
+[[Installation (without Xapian)]]
+
+[[Installation (with Xapian)]]
+
 [[Migrating from Documents to DMSF]]
+
+[[Usage]]
