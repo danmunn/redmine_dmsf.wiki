@@ -4,7 +4,7 @@
 
 [[Features and screenshots|Features]]
 
-[[Compatibility]]
+[[Compatibility and Dependencies]]
 
 [[Installation (without Xapian)]]
 
