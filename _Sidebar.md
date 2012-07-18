@@ -1,7 +1,7 @@
 *Table Of Contents*
 
-[[History of DMSF|doc_history]]
+[[History of DMSF|History]]
 
-[[Features and screenshots|doc_features]]
+[[Features and screenshots|Features]]
 
-[[Documentation|doc_documentation]]
+[[Documentation|Documentation]]
