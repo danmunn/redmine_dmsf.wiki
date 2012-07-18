@@ -1,16 +1,16 @@
-Once installed, DMSF act as project module.
+Once _installed_, DMSF act as project module.
 To use it, you must check DMSF in the projects settings under modules.
 
-Once enabled, the search options are extended by a "Dmsf files" checkbox, that allows you to search DMSF content.
+Once _enabled_, the search options are extended by a "Dmsf files" checkbox, that allows you to search DMSF content.
 
-h2. Link to DMSF files
+## Link to DMSF files
 * {{dmsf(17)}} link to file with id 17
 * {{dmsf(17,File)}} link to file with id 17 with link text "File"
 * {{dmsf(17,File,10)}} link to file with id 17 with link text "File" and link pointing to revision 10 
 
 The DMSF file/revision id can be found in the link for file/revision download.
 
-h2. Link to DMSF folders
+## Link to DMSF folders
 * {{dmsff(5)}} link to folder with id 5
 * {{dmsff(5,Folder)}} link to folder with id 5 with link text "Folder" 
 
