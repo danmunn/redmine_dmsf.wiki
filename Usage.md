@@ -16,10 +16,9 @@ The DMSF file/revision id can be found in the link for file/revision download.
 
 Just like with files, folder ids can be found in the links for folder opening.
 
-h2. Publish DMSF syntax in wiki syntax help
+## Publish DMSF syntax in wiki syntax help
 
 Include the following in file <redmine_root>/public/help/wiki_syntax_detailed.html
-## HTML
  ```html
 <ul>
     <li>
