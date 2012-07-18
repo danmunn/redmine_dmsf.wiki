@@ -12,4 +12,6 @@
 
 [[Migrating from Documents to DMSF]]
 
-[[Usage]]
+[[Referencing DMSF Documents]]
+
+[[Usage / In-Depth Documentation]]
