@@ -1,5 +1,7 @@
-*TOC*
+*Table Of Contents*
 
-[[History|doc_History]]
+[[History of DMSF|doc_history]]
 
-2...
+[[Features and screenshots|doc_features]]
+
+[[Documentation|doc_documentation]]
