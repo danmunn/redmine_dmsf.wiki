@@ -1,0 +1,14 @@
+1. Download the redmine_dmsf plugin and extract it to vendor/plugins/redmine_dmsf
+
+2. Make sure your application server / web server has access to the files.
+Example: @chown -R www-data:www-data /opt/redmine/vendor/plugins/redmine_dmsf@
+
+3. Initialize/Update database: @rake db:migrate:plugins RAILS_ENV="production"@
+
+4. Restart application server or web server (There are several ways to do this, one would be to @touch /opt/redmine/tmp/restart.txt@)
+
+*That's all, really*
+
+You should now
+* configure the plugin: @Administration -> Plugins -> DMSF -> Configure@
+* assign permissions for DMSF to the appropriate roles
