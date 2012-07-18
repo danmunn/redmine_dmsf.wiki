@@ -4,4 +4,4 @@
 
 [[Features and screenshots|Features]]
 
-[[Documentation|Documentation]]
+[[Migrating from Documents to DMSF]]

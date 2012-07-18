@@ -1,11 +1,5 @@
 .
 
-h1. This page is a work in progress by jniggemann
-
-*Please edit these pages as you see fit, but preserve the overall structure*
-
-***
-
 h1. Migrating from Documents to DMSF
 
 *Create a backup before you begin*
