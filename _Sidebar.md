@@ -1,5 +1,5 @@
 *TOC*
 
-[[DOC_History]]
+[[DOC_History|History]]
 
 2...
