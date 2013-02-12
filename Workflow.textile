@@ -1,0 +1,82 @@
+h1. Workflow
+
+Specification of DMSF workflow.
+
+h2. Management
+
+Here we define how to create, edit or delete a workflow.
+
+* A workflow can be assigned to a folder or a document. 
+* State of the workflow is indicated by a worflow state: _None_, _Waiting for approval_, _Approved_, _Rejected_ in a document revision or folder properies. The state is indicated by an icon in the main DMSF view.
+* The default state is _None_.
+* A document or folder workflow is started by assigning a defined workflow.
+
+h3. Definition
+
+* Workflows are defined per project or folder.
+* A workflow is defined by assigning users in particular order with a dependency. 
+* Each workflow consists of one or more steps.
+* Each step include one or more users and their dependency. It means that we can assign a new user with a dependency _AND_ or _OR_. So to proceed to a next step is required an approval by one or all users. So we will be able to define serial or parallel workflow this way.
+* Users included in a workflow must be members of the project.
+
+h2. Process
+
+Here we describe step by step the whole process.
+
+h3. Workflow definition
+
+# A project workflows are available from a document or folder properties.
+# There will be a new form with worflow definition.
+# In the new workflow form will be a link +New step+ and a list of all project members. It will be allowed to add new users from the member list with _AND_ or _OR_ dependency.
+# Due dates are given in number of days since the workflow is started.
+# It will be allowed to modify or to delete a selected step.
+# It will be allowed to reorder list of steps.
+
+Users assigning:
+
+|_. Step |_. User(s) |_. Due date ||
+| 1 | Manager A *OR* Manager B | 7 |+Edit+ +Delete+ |
+| 2 | Top Manager X | 14 | +Edit+ +Delete+ |
+
+h3. Assigning
+
+* It will be allowed to assign a workflow to a new document revision or to an existing folder.
+* If a workflow is assigned to a document or a folder, the state is automatically changed to _Waiting for approval_.
+
+h3. Approving
+
+* An assigned user has three options: to approve or to reject the document or folder or to delegate approving to another user.
+* In case of rejecting or delegating the user must comment it. The commenting is optional in case of approving.
+
+h3. End of the process
+
+* If a document has been approved by all required users its state is changed to _Approved_ and it is released for other users.
+* If the document has been rejected the state is changed to _Rejected_ and a new revision must be uploaded and the workflow restarted.
+
+h2. Notification
+
+* Notification emails are sent to participants of the workflow, to the workflow owner and to other members of the project.
+* The emails always contain link to a document or folder that is the subject of approving. 
+
+Communication matrix:
+
+|_.Event|_.Receiver(s)|
+|Workflow assigned|All users included in the first step of the workflow|
+|A user approves the document or folder|If it was the last vote required to proceed to the next step all users included in the next step. If it was the last step all members of the project|
+|Due date is reached|Users in the current step|
+|A user rejects the document or folder|All users of the workflow and the workflow owner|
+
+h2. Limitation
+
+* Only the last document revision is a subject of an approval process. 
+* Document will be in approved state when last revision is approved
+* No new document revision can be created if the last revision has got assigned an unfinished workflow.
+* No documents can be uploaded, moved, copied or deleted in folder that has got assigned an unfinished workflow.
+* Documents and folders with assigned an unfinished workflow are available for users included in the workflow process. For all other users these documents and folders are not available.
+* There will be a new workflow permission. Workflow will be available for roles with this workflow permission.
+* Workflow state (participants, status of participants) is visible by each document or folder with assigned workflow.
+* Document approval history including approval dates and comments will be available to review.
+
+h2. Flow chart
+!http://bbb.nfx.cz/images/workflow.png(Flow chart)!
+---
