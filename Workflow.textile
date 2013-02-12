@@ -79,4 +79,3 @@ h2. Limitation
 
 h2. Flow chart
 !http://bbb.nfx.cz/images/workflow.png(Flow chart)!
----

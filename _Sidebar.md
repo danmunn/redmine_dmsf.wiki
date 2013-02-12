@@ -15,3 +15,5 @@
 [[Referencing DMSF Documents]]
 
 [[Usage / In-Depth Documentation]]
+
+[[Specification]]
