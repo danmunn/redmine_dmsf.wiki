@@ -9,15 +9,15 @@ Here we define how to create, edit, execute or delete an approval workflow.
 Here we define how to create, edit, execute or delete an approval workflow.
 * An approval workflow can be assigned to a document or a folder.
 * The state of the approval workflow is indicated by a workflow state as follows:
-** None – No approval workflow has been assigned.
-** Draft – An approval workflow has been already assigned but the workflow hasn't been started yet.
-** Approval step 1 – The approval workflow has been started.
+** _None_ – No approval workflow has been assigned.
+** _Draft_ – An approval workflow has been already assigned but the workflow hasn't been started yet.
+** _Approval step 1_ – The approval workflow has been started.
 ...
-** Approval step n – The last approval step.
-** Approved – The document or the folder has been approved
-** Rejected– The document or the folder has been rejected
+** _Approval step n_ – The last approval step.
+** _Approved_ – The document or the folder has been approved
+** _Rejected_ – The document or the folder has been rejected
 * The state is indicated by an icon in the main DMSF view.
-* The default approval state is None or Draft if an approval workflow is assigned.
+* The default approval state is _None_ or _Draft_ if an approval workflow is assigned.
 * A document or a folder approval workflow is started by a button Start approval workflow after an approval workflow is assigned.
 
 h3. Definition
@@ -52,20 +52,20 @@ h3. Assigning
 
 * Each project member with the permission to update a document or a folder will be allowed to assign and to start an approval workflow by the document or the folder. 
 * Project and global approval workflows are available for assigning.
-* If an approval workflow is assigned the state is changed to Draft, the document of the folder is locked and it is not possible to change it.
+* If an approval workflow is assigned the state is changed to _Draft_, the document of the folder is locked and it is not possible to change it.
 
 h3. Approving
 
 * An assigned approver has three options: to approve or to reject the document or to delegate approving to another user.
 * If an approver approves the document, it is forwarded to the next approver in the approval chain,
-* If an approver rejects the document, the state is changed to Rejected.
+* If an approver rejects the document, the state is changed to _Rejected_.
 * If an approver delegates the approval, the state remains unchanged but it is forwarded to the delegate.
 * In case of rejecting or delegating the approver must comment it. The commenting is optional in case of approving. A clear reason for rejection or delegation must be provided.
 
 h3. End of the process
 
-* If a document has been approved by all required approvers its state is changed to Approved and it remains locked.
-* If the document has been rejected the state is changed to Rejected, the document is unlocked and a new revision must be uploaded and the approval workflow restarted.
+* If a document has been approved by all required approvers its state is changed to _Approved_ and it remains locked.
+* If the document has been rejected the state is changed to _Rejected_, the document is unlocked and a new revision must be uploaded and the approval workflow restarted.
 
 h2. Email notification
 
@@ -82,7 +82,7 @@ h2. Email notification
 h2. Limitation
 
 * Only the last document revision is the subject to approving.
-* A document is in Approved state when the last revision is approved.
+* A document is in _Approved_ state when the last revision is approved.
 * Neither a document nor a folder can be updated during the approval workflow process.
 * Subjects to approving are locked, read only in other words during the process.
 * Approval workflow state is is visible to all document and folder that are being approved.
