@@ -1,81 +1,105 @@
-h1. Workflow
+h1. Approval workflow
 
-Specification of DMSF workflow.
+Specification of DMSF approval workflow.
 
 h2. Management
 
-Here we define how to create, edit or delete a workflow.
+Here we define how to create, edit, execute or delete an approval workflow.
 
-* A workflow can be assigned to a folder or a document. 
-* State of the workflow is indicated by a worflow state: _None_, _Waiting for approval_, _Approved_, _Rejected_ in a document revision or folder properies. The state is indicated by an icon in the main DMSF view.
-* The default state is _None_.
-* A document or folder workflow is started by assigning a defined workflow.
+Here we define how to create, edit, execute or delete an approval workflow.
+* An approval workflow can be assigned to a document or a folder.
+* The state of the approval workflow is indicated by a workflow state as follows:
+** None – No approval workflow has been assigned.
+** Draft – An approval workflow has been already assigned but the workflow hasn't been started yet.
+** Approval step 1 – The approval workflow has been started.
+...
+** Approval step n – The last approval step.
+** Approved – The document or the folder has been approved
+** Rejected– The document or the folder has been rejected
+* The state is indicated by an icon in the main DMSF view.
+* The default approval state is None or Draft if an approval workflow is assigned.
+* A document or a folder approval workflow is started by a button Start approval workflow after an approval workflow is assigned.
 
 h3. Definition
 
-* Workflows are defined per project or folder.
-* A workflow is defined by assigning users in particular order with a dependency. 
-* Each workflow consists of one or more steps.
-* Each step include one or more users and their dependency. It means that we can assign a new user with a dependency _AND_ or _OR_. So to proceed to a next step is required an approval by one or all users. So we will be able to define serial or parallel workflow this way.
-* Users included in a workflow must be members of the project.
+* Approval workflows are defined either globally or per project and can be executed multiple time within it. It means that a single approval workflow can be assigned to multiple documents or folders. Global workflow can be used all over KDP.
+* An approval workflow is defined by a logical name and by assigning users – approvers in a particular order with a given dependency.
+* Each approval workflow consists of one or more approval steps.
+* Each approval step includes one or more approver and their dependency. It means that we can assign a new user with a dependency AND or OR. So to proceed to a next approval step it is required an approval by one all all approvers. Consequently we are able to define serial or parallel workflow this way. 
+* Users included in a project approval workflow must be members of the project.
 
 h2. Process
 
 Here we describe step by step the whole process.
 
-h3. Workflow definition
+h3. Approval workflow definition
 
-# A project workflows are available from a document or folder properties.
-# There will be a new form with worflow definition.
-# In the new workflow form will be a link +New step+ and a list of all project members. It will be allowed to add new users from the member list with _AND_ or _OR_ dependency.
-# Due dates are given in number of days since the workflow is started.
-# It will be allowed to modify or to delete a selected step.
-# It will be allowed to reorder list of steps.
+* Approval workflows are available from a document or a folder. Project and global approval workflows are available.
+* There will be a new form for approval workflow definition.
+* First we define a logical name for the new approval workflow. 
+* There in the new approval workflow form will be a link New step and a list of all project members/all users. It will be allowed to add new approvers from the member/global user list with AND or OR dependency.
+* A maximal reaction time for approving or rejecting an approval step is preset and hard coded on 2 working days.
+* It will be possible to add, modify and delete approval workflow steps and to reorder them.
+* Project approval workflow definition will be available for project managers in the project settings.
+* Global approval workflow definition will be available for administrators in application settings.
 
-Users assigning:
-
-|_. Step |_. User(s) |_. Due date ||
-| 1 | Manager A *OR* Manager B | 7 |+Edit+ +Delete+ |
-| 2 | Top Manager X | 14 | +Edit+ +Delete+ |
+|_. Step |_. User(s) |_. Action |
+| 1 | Manager A *OR* Manager B |+Edit+ +Delete+ ▲ ▼ |
+| 1 | Manager C *AND* Manager D |+Edit+ +Delete+ ▲ ▼ |
+| 2 | Top Manager X | +Edit+ +Delete+ ▲ ▼ |
 
 h3. Assigning
 
-* It will be allowed to assign a workflow to a new document revision or to an existing folder.
-* If a workflow is assigned to a document or a folder, the state is automatically changed to _Waiting for approval_.
+* Each project member with the permission to update a document or a folder will be allowed to assign and to start an approval workflow by the document or the folder. 
+* Project and global approval workflows are available for assigning.
+* If an approval workflow is assigned the state is changed to Draft, the document of the folder is locked and it is not possible to change it.
 
 h3. Approving
 
-* An assigned user has three options: to approve or to reject the document or folder or to delegate approving to another user.
-* In case of rejecting or delegating the user must comment it. The commenting is optional in case of approving.
+* An assigned approver has three options: to approve or to reject the document or to delegate approving to another user.
+* If an approver approves the document, it is forwarded to the next approver in the approval chain,
+* If an approver rejects the document, the state is changed to Rejected.
+* If an approver delegates the approval, the state remains unchanged but it is forwarded to the delegate.
+* In case of rejecting or delegating the approver must comment it. The commenting is optional in case of approving. A clear reason for rejection or delegation must be provided.
 
 h3. End of the process
 
-* If a document has been approved by all required users its state is changed to _Approved_ and it is released for other users.
-* If the document has been rejected the state is changed to _Rejected_ and a new revision must be uploaded and the workflow restarted.
+* If a document has been approved by all required approvers its state is changed to Approved and it remains locked.
+* If the document has been rejected the state is changed to Rejected, the document is unlocked and a new revision must be uploaded and the approval workflow restarted.
 
-h2. Notification
+h2. Email notification
 
-* Notification emails are sent to participants of the workflow, to the workflow owner and to other members of the project.
-* The emails always contain link to a document or folder that is the subject of approving. 
+* Notifications emails are distributed to all participants of the approval workflow, to the approval workflow owner and to other members of the project.
+* The emails always contain a link to the document or the folder that is the subject to approving.
 
-Communication matrix:
-
-|_.Event|_.Receiver(s)|
-|Workflow assigned|All users included in the first step of the workflow|
-|A user approves the document or folder|If it was the last vote required to proceed to the next step all users included in the next step. If it was the last step all members of the project|
-|Due date is reached|Users in the current step|
-|A user rejects the document or folder|All users of the workflow and the workflow owner|
+|_. ID |_. Event |_. Receiver(s) |
+|_. e1 | The approval workflow is started | All approvers of the first step |
+|_. e2 | An approval workflow step is finished | All approvers of the next step and workflow owner |
+|_. e3 | The document has been approved | All members of the project |
+|_. e4 | The document has been rejected | All participants of the workflow and the workflow owner |
+|_. - | Due date has been reached | All approvers in the given step who haven't approved yet. These notifications are resent every working day. |
 
 h2. Limitation
 
-* Only the last document revision is a subject of an approval process. 
-* Document will be in approved state when last revision is approved
-* No new document revision can be created if the last revision has got assigned an unfinished workflow.
-* No documents can be uploaded, moved, copied or deleted in folder that has got assigned an unfinished workflow.
-* Documents and folders with assigned an unfinished workflow are available for users included in the workflow process. For all other users these documents and folders are not available.
-* There will be a new workflow permission. Workflow will be available for roles with this workflow permission.
-* Workflow state (participants, status of participants) is visible by each document or folder with assigned workflow.
-* Document approval history including approval dates and comments will be available to review.
+* Only the last document revision is the subject to approving.
+* A document is in Approved state when the last revision is approved.
+* Neither a document nor a folder can be updated during the approval workflow process.
+* Subjects to approving are locked, read only in other words during the process.
+* Approval workflow state is is visible to all document and folder that are being approved.
+* Approval workflow state and history will be available to review in an info window. This window will be available fro all approval participants and the workflow owner.
+
+h2. States and allowed states transitions matrix
+
+| From/To |_. None |_. Draft |_. Step ~i~ |_. Step ~i+1~ |_. Approved |_. Rejected |
+|_. None |  |_. X  |  |  |  |  |
+|_. Draft |_. X |  |_. X → e ~1~  |  |  |  |
+|_. Step ~i~ |  |  |  |_. X → e ~2~  |  |  |
+|_. Step ~i+1~ |  |  |  |  |_. X → e ~3~ |_. X → e ~4~ |
+|_. Approved |  |  |  |  |  |  |
+|_. Rejected |  |  |  |  |  |  |
+
+e ~n~ indicates an email notification. See the email notification matrix above.
 
 h2. Flow chart
+
 !http://bbb.nfx.cz/images/workflow.png(Flow chart)!
