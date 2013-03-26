@@ -124,3 +124,7 @@ h2. States and allowed states transitions matrix
 |_. Rejected |  |  |  |  |  |  |
 
 e ~n~ indicates an email notification. See the email notification matrix above.
+
+h1. Data model
+
+!http://bbb.nfx.cz/images/db_model.png(Data model)!
