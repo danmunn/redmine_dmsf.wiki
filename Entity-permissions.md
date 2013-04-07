@@ -1,8 +1,8 @@
-h1. Entity permissions
+#Entity permissions
 
 Specification for Entity permissions
 
-h2. List of permissions
+## List of permissions
 
 The permissions identified within DMSF 1.5 will be as follows
 * View
@@ -20,7 +20,7 @@ The permissions identified within DMSF 1.5 will be as follows
 * Permission Assignment
   * Allows for modification of an entities permission.
 
-h2. Management
+## Management
 
 Here we define how to create, edit, delete (and perceive) permissions on Dmsf Entities.
 * A permission can be 
