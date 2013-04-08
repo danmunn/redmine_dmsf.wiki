@@ -22,5 +22,12 @@ The permissions identified within DMSF 1.5 will be as follows
 
 ## Management
 
-Here we define how to create, edit, delete (and perceive) permissions on Dmsf Entities.
-* A permission can be 
+Key points about permissions:
+* Assignment can be against either a file or a folder.
+* Inheritence of permissions is automatic.
+* Permissions can be assigned against a specific user or a role.
+* A permission assigned against a specific user holds more weight then a permission assigned to a role.
+* Permssions can be assigned as either an allow or a prevent.
+* More weight is placed on an allow then a prevent:
+  * If a user is a member of two roles one with an allow and one with a prevent, then they would be allowed.
+  * This does not apply to user-specific permissions as they hold more weight.
