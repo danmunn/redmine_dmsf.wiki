@@ -154,15 +154,25 @@ h2. Limitation
 
 h2. States and allowed states transitions matrix
 
-| From/To |_. None |_. Draft |_. Step ~i~ |_. Step ~i+1~ |_. Approved |_. Rejected |
-|_. None |  |_. X  |  |  |  |  |
-|_. Draft |_. X |  |_. X → e ~1~  |  |  |  |
-|_. Step ~i~ |  |  |  |_. X → e ~2~ (e ~5~) |_. X → e ~3~ |_. X → e ~4~ |
-|_. Step ~i+1~ |  |  |  |  |_. X → e ~3~ |_. X → e ~4~ |
-|_. Approved |  |  |  |  |  |  |
-|_. Rejected |  |  |  |  |  |  |
+!http://bbb.nfx.cz/images/transitions.png(State transitions)!
 
+| From/To      |_. None |_. Draft |_. Step ~i~  |_. Step ~i+1~        |_. Approved  |_. Rejected  |
+|_. None       |        |_. X     |             |                     |             |             |
+|_. Draft      |_. X    |         |_. X → e ~1~ |                     |             |             |
+|_. Step ~i~   |        |         |             |_. X → e ~2~ (e ~5~) |_. X → e ~3~ |_. X → e ~4~ |
+|_. Step ~i+1~ |        |         |             |                     |_. X → e ~3~ |_. X → e ~4~ |
+|_. Approved   |        |         |             |                     |             |             |
+|_. Rejected   |        |         |             |                     |             |             |
 e ~n~ indicates an email notification. See the email notification matrix above.
+
+|_. Action |_. Workflow column  |_. Log - action |
+|          |None                |                |
+|Assignment|Assigned            |Assignment      |
+|Start     |Waiting for approval|Start           |
+|Approval  |Waiting for approval|Approval        |
+|Approval  |Approved            |Approval        |
+|Delegation|Waiting for approval|Delegation      |
+|Rejection |Rejected            |Rejection       |
 
 h1. Data model
 
