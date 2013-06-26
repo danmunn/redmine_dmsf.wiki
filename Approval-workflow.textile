@@ -90,7 +90,46 @@ h2. Email notification
 |_. e2 | An approval workflow step is finished | All approvers of the next step and workflow owner |
 |_. e3 | The document has been approved | All members of the project |
 |_. e4 | The document has been rejected | All participants of the workflow and the workflow owner |
+|_. e5 | An approval step has been delegated | The delegate |
 |_. - | Due date has been reached | All approvers in the given step who haven't approved yet. These notifications are resent every working day. |
+
+h3. Email templates
+
+*e1 - Approval workflow <% workflow name %> started*
+<pre>Dear user,
+The approval workflow '<% workflow name %>' assigned to '<% file name %>' document has just been started and you are expected to do an approval in the current approval step. 
+To procced click on the check box icon next to the document in <% folder url%>. 
+</pre>
+
+*e2 - Approval workflow <% workflow name %> requires your approval*
+<pre>Dear user,
+The approval workflow '<% workflow name %>' assigned to '<% file name %>' document has just finished one of the approval steps and you are expected to do an approval in the next approval step. 
+To procced click on the check box icon next to the document in <% folder url %>. 
+</pre>
+
+*e2 - Approval workflow <% workflow name %> updated*
+<pre>Dear user,
+The approval workflow '<% workflow name %>' assigned to '<% file name %>' document has just finished one of the approval steps. 
+To see the current status of the approval workflow click on the workflow status the document in <% folder url %>. 
+</pre>
+
+*e3 - Approval workflow <% workflow name %> approved*
+<pre>Dear user,
+The approval workflow '<% workflow name %>' assigned to '<% file name %>' document has just been finished and the document has been approved. 
+To see the approval history click on the workflow status of the document in <% folder url %>. 
+</pre>
+
+*e4 - Approval workflow <% workflow name %> rejected*
+<pre>Dear user,
+The approval workflow '<% workflow name %>' assigned to '<% file name %>' document has just been finished and the document has been rejected because of '<% note %>'. 
+To see the approval history click on the workflow status of the document in <% folder url %>. 
+</pre>
+
+*e5 - Approval workflow <% workflow name %> step delegated*
+<pre>Dear user,
+The approval workflow '<% workflow name %>' assigned to '<% file name %>' document has just been delegated because of '<% note %>' and you are expected to do an approval in the current approval step. 
+To procced click on the check box icon next to the document in <% folder url %>. 
+</pre>
 
 h2. Limitation
 
@@ -118,7 +157,7 @@ h2. States and allowed states transitions matrix
 | From/To |_. None |_. Draft |_. Step ~i~ |_. Step ~i+1~ |_. Approved |_. Rejected |
 |_. None |  |_. X  |  |  |  |  |
 |_. Draft |_. X |  |_. X → e ~1~  |  |  |  |
-|_. Step ~i~ |  |  |  |_. X → e ~2~  |_. X → e ~3~ |_. X → e ~4~ |
+|_. Step ~i~ |  |  |  |_. X → e ~2~ (e ~5~) |_. X → e ~3~ |_. X → e ~4~ |
 |_. Step ~i+1~ |  |  |  |  |_. X → e ~3~ |_. X → e ~4~ |
 |_. Approved |  |  |  |  |  |  |
 |_. Rejected |  |  |  |  |  |  |
