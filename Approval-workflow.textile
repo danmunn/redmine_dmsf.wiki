@@ -98,13 +98,13 @@ h3. Email templates
 *e1 - Approval workflow <% workflow name %> started*
 <pre>Dear user,
 The approval workflow '<% workflow name %>' assigned to '<% file name %>' document has just been started and you are expected to do an approval in the current approval step. 
-To procced click on the check box icon next to the document in <% folder url%>. 
+To proceed click on the check box icon next to the document in <% folder url%>. 
 </pre>
 
 *e2 - Approval workflow <% workflow name %> requires your approval*
 <pre>Dear user,
 The approval workflow '<% workflow name %>' assigned to '<% file name %>' document has just finished one of the approval steps and you are expected to do an approval in the next approval step. 
-To procced click on the check box icon next to the document in <% folder url %>. 
+To proceed click on the check box icon next to the document in <% folder url %>. 
 </pre>
 
 *e2 - Approval workflow <% workflow name %> updated*
@@ -128,7 +128,7 @@ To see the approval history click on the workflow status of the document in <% f
 *e5 - Approval workflow <% workflow name %> step delegated*
 <pre>Dear user,
 The approval workflow '<% workflow name %>' assigned to '<% file name %>' document has just been delegated because of '<% note %>' and you are expected to do an approval in the current approval step. 
-To procced click on the check box icon next to the document in <% folder url %>. 
+To proceed click on the check box icon next to the document in <% folder url %>. 
 </pre>
 
 h2. Limitation
