@@ -91,7 +91,7 @@ h2. Email notification
 |_. e3 | The document has been approved | All members of the project |
 |_. e4 | The document has been rejected | All participants of the workflow and the workflow owner |
 |_. e5 | An approval step has been delegated | The delegate |
-|_. - | Due date has been reached | All approvers in the given step who haven't approved yet. These notifications are resent every working day. |
+|_. e6 | Due date has been reached | All approvers in the given step who haven't approved yet. These notifications are resent every working day. |
 
 h3. Email templates
 
@@ -128,6 +128,12 @@ To see the approval history click on the workflow status of the document in <% f
 *e5 - Approval workflow <% workflow name %> step delegated*
 <pre>Dear user,
 The approval workflow '<% workflow name %>' assigned to '<% file name %>' document has just been delegated because of '<% note %>' and you are expected to do an approval in the current approval step. 
+To proceed click on the check box icon next to the document in <% folder url %>. 
+</pre>
+
+*e6 - Approval workflow <% workflow name %> requires your approval*
+<pre>Dear user,
+The approval workflow '<% workflow name %>' assigned to '<% file name %>' document has just finished one of the approval steps and you are expected to do an approval in the next approval step. 
 To proceed click on the check box icon next to the document in <% folder url %>. 
 </pre>
 
