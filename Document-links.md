@@ -8,6 +8,10 @@ There will be possible to create a link to another file or folder from the same 
 
 If the target is removed or moved later the original link remains unchanged and still point to the original target however no more existing. These orphaned links are not automatically removed.
 
-# Creating a link
+# User interface
+
+## Creation of a link
+
+There will be a new command icon next to the plus icon _Add folder_ in the top right corner of the main view. After a click on that icon a new form _New document link_ will be opened.
 
 # Data model
