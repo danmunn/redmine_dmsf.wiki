@@ -24,6 +24,8 @@ Links will be displayed in the main DMSF view among other files and folders orde
 
 In general all actions except deletion will be applied on targets. Also the action icon states will be taken from targets.
 
+In case of a document link, it always points on the last revision of the target document.
+
 ### Download
 
 The target will be downloaded.
