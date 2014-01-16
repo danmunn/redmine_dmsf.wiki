@@ -10,8 +10,46 @@ If the target is removed or moved later the original link remains unchanged and 
 
 # User interface
 
-## Creation of a link
+## Creation
 
 There will be a new command icon next to the plus icon _Add folder_ in the top right corner of the main view. After a click on that icon a new form _New document link_ will be opened.
+
+The new form will consist of a link name and target path.
+
+## Representation
+
+Links will be displayed in the main DMSF view among other files and folders ordered by title as the other items. Links will differ from real files and folders by font color and icon.
+
+## Bahaviour
+
+In general all actions except deletion will be applied on targets. Also the action icon states will be taken from targets.
+
+### Download
+
+The target will be downloaded.
+
+### Email
+
+The target will be emailed.
+
+### Details
+
+The target's details form will be opened.
+
+### Lock/Unlock
+
+The target will be locked/unlocked.
+
+### Delete 
+
+The link will be deleted. The target remains unchanged.
+
+### Notifications On/Off
+
+Notification for the target object will be turn on/off.
+
+### Approval workflow
+
+All actions will be applied on the target.
 
 # Data model
