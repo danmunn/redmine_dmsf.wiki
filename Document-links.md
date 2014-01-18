@@ -20,7 +20,7 @@ The new form will consist of a link name and target path.
 
 Links will be displayed in the main DMSF view among other files and folders ordered by title as the other items. Links will differ from real files and folders by font color and icon.
 
-!http://bbb.nfx.cz/images/main_view.png(The main view)!
+![The main view](http://bbb.nfx.cz/images/main_view.png)
 
 ## Bahaviour
 
