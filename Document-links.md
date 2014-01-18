@@ -28,7 +28,7 @@ In general all actions except deletion will be applied on targets. Also the acti
 
 In case of a document link, it always points on the last revision of the target document.
 
-### Download, Email, Details, Lock/Unlock, Notifications On/Off, Approval workflow
+### Download, Email, Details, Lock, Notifications, Approval workflow
 
 The action will be applied on the target. 
 
