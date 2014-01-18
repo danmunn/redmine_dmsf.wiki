@@ -20,7 +20,7 @@ The new form will consist of a link name and target path.
 
 Links will be displayed in the main DMSF view among other files and folders ordered by title as the other items. Links will differ from real files and folders by font color and icon.
 
-![The main view](http://bbb.nfx.cz/images/main_view.png)
+![Main view](http://bbb.nfx.cz/images/main_view.png)
 
 ## Bahaviour
 
@@ -37,3 +37,5 @@ The action will be applied on the target.
 The link will be deleted. The target remains unchanged.
 
 # Data model
+
+![Data model](http://bbb.nfx.cz/images/dmsf_links_db.png)
