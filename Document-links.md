@@ -16,6 +16,8 @@ There will be a new command icon next to the plus icon _Add folder_ in the top r
 
 The new form will consist of a link name and target path.
 
+![New folder link form](http://bbb.nfx.cz/images/new_folder_link.png)
+
 ## Representation
 
 Links will be displayed in the main DMSF view among other files and folders ordered by title as the other items. Links will differ from real files and folders by font color and icon.
