@@ -23,8 +23,6 @@ h3. Definition
 * Approval workflows are defined either globally or per project and can be executed multiple times within it. It means that a single approval workflow can be assigned to multiple documents or folders. Global workflow can be used all over KDP.
 * An approval workflow is defined by a logical name and by assigning users – approvers in a particular order with a given dependency.
 
-!http://bbb.nfx.cz/images/main_view.png(The main view)!
-
 * Each approval workflow consists of one or more approval steps.
 * Each approval step includes one or more approver and their dependency. It means that we can assign a new user with a dependency AND or OR. So to proceed to a next approval step it is required an approval by one all approvers. Consequently we are able to define serial or parallel workflow this way. E.g. both approaches are combined in the screen shot of the approval workflow definition above. There in the first step approvals of Uwe Raab and Uwe Ampler are required to proceed to the next step. On the contrary only one approval of either John Smith or Alan Poe is enough to proceed to the second step. 
 * Users included in a project approval workflow must be members of the project.
