@@ -20,38 +20,20 @@ The new form will consist of a link name and target path.
 
 Links will be displayed in the main DMSF view among other files and folders ordered by title as the other items. Links will differ from real files and folders by font color and icon.
 
+!http://bbb.nfx.cz/images/main_view.png(The main view)!
+
 ## Bahaviour
 
 In general all actions except deletion will be applied on targets. Also the action icon states will be taken from targets.
 
 In case of a document link, it always points on the last revision of the target document.
 
-### Download
+### Download, Email, Details, Lock/Unlock, Notifications On/Off, Approval workflow
 
-The target will be downloaded.
-
-### Email
-
-The target will be emailed.
-
-### Details
-
-The target's details form will be opened.
-
-### Lock/Unlock
-
-The target will be locked/unlocked.
+The action will be applied on the target. 
 
 ### Delete 
 
 The link will be deleted. The target remains unchanged.
-
-### Notifications On/Off
-
-Notification for the target object will be turn on/off.
-
-### Approval workflow
-
-All actions will be applied on the target.
 
 # Data model
