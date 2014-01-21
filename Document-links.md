@@ -8,6 +8,8 @@ There will be possible to create a link to another document or folder from the s
 
 If the target document is going to be removed or moved the user will be warn about existing links and these links will be automatically removed.
 
+![Data representation](http://bbb.nfx.cz/images/structure.png)
+
 # User interface
 
 ## Creation
