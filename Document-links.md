@@ -2,11 +2,11 @@ Specification of document links.
 
 # Basic philosophy
 
-The basic philosophy comes from the idea of a special type of file that is a reference of another file or folder. In the file systems of operating systems we call them _symbolic links_.
+The basic philosophy comes from the idea of a special type of document that is a reference of another document or folder. They are called _symbolic links_ in classical operating systems.
 
-There will be possible to create a link to another file or folder from the same or another folder of the same or another project. Links will behave as if operating directly on the target file or folder. It means for example that if you download or email a link, the referenced file will be sent to the user. 
+There will be possible to create a link to another document or folder from the same or another folder of the same or another project. Links will behave as if operating directly on the target document or folder. It means for example that if you download or email a link, the referenced file will be sent to the user. 
 
-If the target is removed or moved later, the original link remains unchanged and still points to the original target however no more existing. These orphaned links are not automatically removed.
+If the target document is going to be removed or moved the user will be warn about existing links and these links will be automatically removed.
 
 # User interface
 
@@ -14,29 +14,29 @@ If the target is removed or moved later, the original link remains unchanged and
 
 There will be a new command icon next to the plus icon _Add folder_ in the top right corner of the main view. After a click on that icon a new form _New document link_ will be opened.
 
-The new form will consist of a link name and target path.
+The new form will consist of a link name and target document path.
 
 ![New folder link form](http://bbb.nfx.cz/images/new_folder_link.png)
 
 ## Representation
 
-Links will be displayed in the main DMSF view among other files and folders ordered by title as the other items. Links will differ from real files and folders by font color and icon.
+Links will be displayed in the main DMSF view among other documents and folders ordered by title as the other items. Links will differ from other documents and folders by font colour and icon.
 
 ![Main view](http://bbb.nfx.cz/images/main_view.png)
 
-## Bahaviour
+## Behaviour
 
-In general all actions except deletion will be applied on targets. Also the action icon states will be taken from targets.
+All actions except deletion will be applied on targets in general. Also the action icon states will be taken from target documents.
 
-In case of a document link, it always points on the last revision of the target document.
+In case of a document link, it always points on the last revision of the target document. Folder links point on the target folders.
 
 ### Download, Email, Details, Lock, Notifications, Approval workflow
 
-The action will be applied on the target. 
+The action will be applied on the target document. 
 
 ### Delete 
 
-The link will be deleted. The target remains unchanged.
+The link will be deleted. The target document remains unchanged.
 
 # Data model
 
