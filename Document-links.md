@@ -18,7 +18,7 @@ There will be two ways how to create a link to a file or folder:
 
 ### Create a link in the current location to another file or folder
 
-There will be a new command in the command toolbar in the file or folder details form. After a click on that icon a new form _New document link_ will be opened. The user will chooses a destination project and folder where the new link to the current file or folder will be placed.
+There will be a new command in the command toolbar in the file or folder details form. After a click on that icon a new form _New document link_ will be opened. The user will choose a destination project and folder where the new link to the current file or folder will be placed.
 
 ### Create a link from the current file or folder to another folder
 
