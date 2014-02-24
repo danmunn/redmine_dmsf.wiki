@@ -14,7 +14,15 @@ If the target document is going to be removed or moved the user will be warn abo
 
 ## Creation
 
-There will be a new command icon next to the plus icon _Add folder_ in the top right corner of the main view. After a click on that icon a new form _New document link_ will be opened.
+There will be two ways how to create a link to a file or folder:
+
+### Create a link in the current location to another file or folder
+
+There will be a new command in the command toolbar in the file or folder details form. After a click on that icon a new form _New document link_ will be opened. The user will chooses a destination project and folder where the new link to the current file or folder will be placed.
+
+### Create a link from the current file or folder to another folder
+
+There will be a new command icon in the command toolbar in the main view. After a click on that icon a new form _New document link_ will be opened. The user will chooses a destination project and folder or file where the new link will points.
 
 The new form will consist of a link name and target document path.
 
