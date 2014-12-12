@@ -1,1 +1,1 @@
-Specificatrion of REST API
+Specification of REST API
