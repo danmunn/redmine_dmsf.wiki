@@ -17,13 +17,51 @@ DMSF REST API is an interface to access DMSF data from other aplications.
 
 **outputs**: list of documents titles
 
+Query:
+
+`GET /dmsf_files.xml?folder_id=1`
+
+Response:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<dmsf_files type="array" count="2">
+  <dmsf_file>
+    <id>1</id>
+    <name>file.odt</name>
+    ...
+  </dmsf_file>
+  <dmsf_file>
+    <id>2</id>
+    <name>file.ods</name>
+    ...
+  </dmsf_file>
+</dmsf_files>
+```
+
 ### Get a document
 
 The method return all document details.
 
-**iputs**: document id, download?
+**iputs**: document id
 
 **outputs**: title, description, version, workflow, mime type, size, comment
+
+Query:
+
+`GET /dmsf_files.xml?id=1`
+
+Response:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<dmsf_file>
+  <id>1</id>
+  <name>file.odt</name>
+  <content_url>http://localhost:3000/dmsf/files/1?download=1</content_url>
+  ...
+</dmsf_file>
+```
 
 ### Create a folder
 
@@ -31,13 +69,32 @@ The method return all document details.
 
 **outputs**: -
 
+Query:
+
+`POST /dmsf_folder.xml`
+
+<dmsf_folder>
+  <project_id>1</project_id>
+  <folder_id>0</folder_id>
+  <name>New folder</name>
+  ...
+</dmsf_folder>
+
 ### Upload a document into a given folder or the root folder
 
 **iputs**: parent folder id, document
 
 **outputs**: -
 
-## Sample client
+Query:
+
+`POST`
+
+Result:
+
+## Sample clients
+
+### Ruby
 
 ```ruby
 require 'rubygems'
