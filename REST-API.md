@@ -73,12 +73,14 @@ Query:
 
 `POST /dmsf_folder.xml`
 
+```
 <dmsf_folder>
   <project_id>1</project_id>
   <folder_id>0</folder_id>
   <name>New folder</name>
   ...
 </dmsf_folder>
+```
 
 ### Upload a document into a given folder or the root folder
 
