@@ -88,9 +88,35 @@ Query:
 
 Query:
 
-`POST`
+`POST /upload.xml`
 
-Result:
+```
+Content-Type: application/octet-stream
+...
+(request body is the file content)
+```
+Response:
+
+201
+
+<upload>
+  <token>3167.ef1ccdb093229ca1bd0b143618d88742</token>
+</upload>
+
+Query:
+
+`POST /dmsf_file.xml`
+
+```
+<dmsf_file>
+  <project_id>1</project_id>
+  <folder_id>0</folder_id>
+  <name>Specification.pdf</name>
+  <content_type>application/pdf</content_type>
+  <token>3167.ef1ccdb093229ca1bd0b143618d88742</token>
+  ...
+</dmsf_file>
+```
 
 ## Sample clients
 
