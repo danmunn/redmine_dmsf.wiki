@@ -45,7 +45,8 @@ The method return all document details.
 
 **iputs**: document id
 
-**outputs**: document's properties and download URL
+**outputs**: document's properties(id, name, version, project_id, dmsf_folder_id) and download URL(content_url)
+
 Query:
 
 `GET /dmsf_files.xml?id=1`
@@ -57,8 +58,10 @@ Response:
 <dmsf_file>
   <id>1</id>
   <name>file.odt</name>
-  <content_url>http://localhost:3000/dmsf/files/1?download=1</content_url>
-  ...
+  <version>1.0</version>
+  <project_id>1</project_id>
+  <dmsf_folder_id>1</dmsf_folder_id>
+  <content_url>http://localhost:3000/dmsf/files/1?download</content_url>
 </dmsf_file>
 ```
 
