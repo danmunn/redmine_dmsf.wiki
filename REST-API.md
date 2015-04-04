@@ -23,7 +23,7 @@ Query (root folder):
 
 Response (root folder):
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <dmsf_folders total_count="18" type="array">
   <folder>
