@@ -164,20 +164,27 @@ Query:
 require 'rubygems'
 require 'active_resource'
 
+# Simple REST API client in Ruby
+# usage: ruby api_client.rb [login] [password]
+
 # Dmsf file
 class DmsfFile < ActiveResource::Base
   self.site = 'http://localhost:3000/'
-  self.user = '***'
-  self.password = '***'
+  self.user = ARGV[0]
+  self.password = ARGV[1]
 end
 
-# Retrieving a file
-file = DmsfFile.find 1
+# 2. Get a document
+FILE_ID = 17216
+file = DmsfFile.find FILE_ID
 if file
+  puts file.id
   puts file.name
+  puts file.version  
+  puts file.project_id  
+  puts file.content_url
 else
-  puts 'No file with id = 1 found'
+  puts "No file with id = #{FILE_ID} found"
 end
-
 ```
 
