@@ -84,20 +84,19 @@ The method return all document details.
 
 Query:
 
-`GET /dmsf_files.xml?id=1`
+`GET /dmsf/files/17216.xml`
 
 Response:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<dmsf_file>
-  <id>1</id>
-  <name>file.odt</name>
-  <version>1.0</version>
-  <project_id>1</project_id>
-  <dmsf_folder_id>1</dmsf_folder_id>
-  <content_url>http://localhost:3000/dmsf/files/1?download</content_url>
-</dmsf_file>
+<file>
+  <id>17216</id>
+  <name>Rakefile</name>
+  <project_id>12</project_id>
+  <version>0.1</version>
+  <content_url>http://localhost:3000/dmsf/files/17216/download</content_url>
+</file>
 ```
 
 ### Create a folder
