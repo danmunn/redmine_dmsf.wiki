@@ -13,9 +13,9 @@ DMSF REST API is an interface to access DMSF data from other aplications.
 
 ### List of documents in a given folder or the root folder
 
-**iputs**: folder id
+**iputs**: project id, [folder id]
 
-**outputs**: list of documents
+**outputs**: list of sub-folders, files and links
 
 Query:
 
