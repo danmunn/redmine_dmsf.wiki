@@ -12,6 +12,7 @@ DMSF REST API is an interface to access DMSF data from other aplications.
 ## Description
 
 BOTH _XML_ and _JSON_ formats are supported.
+
 Just replace _.xml_ with _.json_.
 
 ### List of documents in a given folder or the root folder
