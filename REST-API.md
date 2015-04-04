@@ -20,6 +20,7 @@ DMSF REST API is an interface to access DMSF data from other aplications.
 Query:
 
 root folder: `GET //projects/12/dmsf.xml`
+
 sub-folder: `GET //projects/12/dmsf.xml?folder_id=51`
 
 Response:
