@@ -170,8 +170,8 @@ require 'active_resource'
 # Dmsf file
 class DmsfFile < ActiveResource::Base
   self.site = 'http://localhost:3000/'
-  self.user = ARGV[0]
-  self.password = ARGV[1]
+  self.user = login
+  self.password = password
 end
 
 # 2. Get a document
@@ -191,6 +191,6 @@ end
 ### CURL
 
 ```bash
-curl -v -H "Content-Type: application/json" -X GET -u ${1}:${2} http://localhost:3000/dmsf/files/17216.xml
+curl -v -H "Content-Type: application/json" -X GET -u login:password http://localhost:3000/dmsf/files/17216.xml
 ```
 
