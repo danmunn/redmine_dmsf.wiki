@@ -188,3 +188,9 @@ else
 end
 ```
 
+### CURL
+
+```bash
+curl -v -H "Content-Type: application/json" -X GET -u ${1}:${2} http://localhost:3000/dmsf/files/17216.xml
+```
+
