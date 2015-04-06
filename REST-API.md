@@ -146,6 +146,10 @@ Response:
 ```
 #### Commit
 
+**iputs**: token, file name, comment, description, [version]
+
+**outputs**: validation errors if any
+
 Query:
 
 `POST --data "@file.xml" //projects/12/dmsf/commit.xml`
@@ -163,8 +167,8 @@ Query:
     <token>15817.c49f68ff81b552d315927df2e27df506</token>
   </uploaded_file>
 </attachments>
-```
 
+```
 Response:
 
 ```xml
