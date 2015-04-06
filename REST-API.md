@@ -123,13 +123,13 @@ _folder.xml_
 
 #### Upload
 
-**iputs**: project id, file
+**iputs**: project id, file name and file
 
 **outputs**: file token
 
 Query:
 
-`POST --data-binary "@cat.gif" //projects/12/dmsf/upload.xml`
+`POST --data-binary "@cat.gif" //projects/12/dmsf/upload.xml?filename=cat.gif`
 
 ```
 Content-Type: application/octet-stream
@@ -148,17 +148,28 @@ Response:
 
 Query:
 
-`POST /dmsf_file.xml`
+`POST --data "@file.xml" //projects/12/dmsf/commit.xml`
 
+```xml
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<attachments>
+  <uploaded_file>
+    <disk_filename>cat.gif</disk_filename>
+    <name>cat.gif</name>
+    <title>cat.gif</title>
+    <description>REST API</description>
+    <comment>From API</comment>
+    <version/>
+    <token>15817.c49f68ff81b552d315927df2e27df506</token>
+  </uploaded_file>
+</attachments>
 ```
-<dmsf_file>
-  <project_id>1</project_id>
-  <folder_id>0</folder_id>
-  <name>Specification.pdf</name>
-  <content_type>application/pdf</content_type>
-  <token>3167.ef1ccdb093229ca1bd0b143618d88742</token>
-  ...
-</dmsf_file>
+
+Response:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<errors type="array"></errors>
 ```
 
 ## Sample clients
@@ -175,8 +186,8 @@ require 'active_resource'
 # Dmsf file
 class DmsfFile < ActiveResource::Base
   self.site = 'http://localhost:3000/'
-  self.user = login
-  self.password = password
+  self.user = ARGV[0]
+  self.password = ARGV[1]
 end
 
 # 2. Get a document
@@ -196,6 +207,7 @@ end
 ### CURL
 
 ```bash
-curl -v -H "Content-Type: application/json" -X GET -u login:password http://localhost:3000/dmsf/files/17216.xml
+# 2. Get a document
+curl -v -H "Content-Type: application/xml" -X GET -u ${1}:${2} http://localhost:3000/dmsf/files/17216.xml
 ```
 
