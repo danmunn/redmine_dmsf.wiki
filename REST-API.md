@@ -121,13 +121,15 @@ _folder.xml_
 
 ### Upload a document into a given folder or the root folder
 
-**iputs**: project id, parent folder id or 0 for the root folder, document
+## Upload
 
-**outputs**: -
+**iputs**: project id, file
+
+**outputs**: file token
 
 Query:
 
-`POST /upload.xml`
+`POST --data-binary "@cat.gif" //projects/12/dmsf/upload.xml`
 
 ```
 Content-Type: application/octet-stream
@@ -136,11 +138,13 @@ Content-Type: application/octet-stream
 ```
 Response:
 
-201
-
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
 <upload>
-  <token>3167.ef1ccdb093229ca1bd0b143618d88742</token>
+  <token>15817.c49f68ff81b552d315927df2e27df506</token>
 </upload>
+```
+## Commit
 
 Query:
 
