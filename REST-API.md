@@ -121,7 +121,7 @@ _folder.xml_
 
 ### Upload a document into a given folder or the root folder
 
-## Upload
+#### Upload
 
 **iputs**: project id, file
 
@@ -144,7 +144,7 @@ Response:
   <token>15817.c49f68ff81b552d315927df2e27df506</token>
 </upload>
 ```
-## Commit
+#### Commit
 
 Query:
 
