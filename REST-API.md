@@ -101,20 +101,22 @@ Response:
 
 ### Create a folder
 
-**iputs**: project id, parent folder id or 0 for the root folder, name
+**iputs**: project id, parent folder id, name
 
 **outputs**: -
 
 Query:
 
-`POST /dmsf_folder.xml`
+`POST --data "@folder.xml" //projects/12/dmsf/create.xml`
 
-```
+_folder.xml_
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
 <dmsf_folder>
-  <project_id>1</project_id>
-  <folder_id>0</folder_id>
-  <name>New folder</name>
-  ...
+  <title>rest_api</title>
+  <description>A folder created via REST API</description>
+  <dmsf_folder_id/>
 </dmsf_folder>
 ```
 
