@@ -110,7 +110,6 @@ Query:
 `POST --data "@folder.xml" //projects/12/dmsf/create.xml`
 
 _folder.xml_
-
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <dmsf_folder>
