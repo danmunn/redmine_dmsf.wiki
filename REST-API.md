@@ -116,7 +116,7 @@ The file itself as a binary stream
 
 **iputs**: project id, parent folder id, name
 
-**outputs**: -
+**outputs**: folder id or validation errors if any
 
 Query:
 
@@ -165,9 +165,9 @@ Response:
 ```
 #### Commit
 
-**iputs**: token, file name, comment, description, [version]
+**iputs**: token, file name, comment, description, [version], [folder_id]
 
-**outputs**: validation errors if any
+**outputs**: file id or validation errors if any
 
 Query:
 
@@ -176,6 +176,7 @@ Query:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <attachments>
+  <folder_id/>
   <uploaded_file>
     <disk_filename>cat.gif</disk_filename>
     <name>cat.gif</name>
@@ -192,7 +193,12 @@ Response:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<errors type="array"></errors>
+<dmsf_files total_count="1" type="array">
+  <file>
+    <id>17229</id>
+    <name>cat.gif</name>
+  </file>
+</dmsf_files>
 ```
 
 ## Sample clients
