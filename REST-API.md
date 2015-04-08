@@ -131,6 +131,12 @@ _folder.xml_
   <dmsf_folder_id/>
 </dmsf_folder>
 ```
+Result:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<errors type="array"></errors>
+```
 
 ### Upload a document into a given folder or the root folder
 
