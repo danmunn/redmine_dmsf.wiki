@@ -155,7 +155,7 @@ Query:
 `POST --data "@file.xml" //projects/12/dmsf/commit.xml`
 
 ```xml
-<?xml version="1.0" encoding="ISO-8859-1" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <attachments>
   <uploaded_file>
     <disk_filename>cat.gif</disk_filename>
