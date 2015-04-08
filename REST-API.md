@@ -82,6 +82,8 @@ The method return all document details.
 
 **outputs**: document's properties(id, name, version, project_id, dmsf_folder_id) and download URL(content_url)
 
+#### Document details
+
 Query:
 
 `GET /dmsf/files/17216.xml`
@@ -97,6 +99,17 @@ Response:
   <version>0.1</version>
   <content_url>http://localhost:3000/dmsf/files/17216/download</content_url>
 </file>
+```
+#### Document content
+
+Query:
+
+`GET /dmsf/files/41532/download`
+
+Response:
+
+```
+The file itself as a binary stream
 ```
 
 ### Create a folder
