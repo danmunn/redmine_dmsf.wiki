@@ -29,50 +29,52 @@ Response:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<dmsf_folders total_count="18" type="array">
-  <folder>
-    <id>8</id>
-    <title>General requests on a bug tracking system</title>
-  </folder>
-  <folder>
-    <id>9</id>
-    <title>Kontron Development Platform analysis</title>
-   </folder>
-</dmsf_folders>
-<dmsf_files total_count="5" type="array">
-  <file>
-    <id>17190</id>
-    <name>cech.pdf</name>
-  </file>
-  <file>
-    <id>17206</id>
-    <name>my_account.png</name>
-  </file>
-</dmsf_files>
-<dmsf_links total_count="3" type="array">
-  <link>
-   <id>1</id>
-   <name>file_link</name>
-   <target_type>DmsfFile</target_type>
-   <target_id>123</target_id>
-   <target_project_id>12</target_project_id>
-  </link>
-  <link>
-   <id>2</id>
-   <name>folder_link</name>
-   <target_type>DmsfFolder</target_type>
-   <target_id>23</target_id>
-   <target_project_id>12</target_project_id>
-  </link>
-  <link>
-   <id>22</id>
-   <name></name>
-   <target_type>DmsfUrl</target_type>
-   <target_id/>
-   <target_project_id>12</target_project_id>
-   <external_url>https://github.com/danmunn/redmine_dmsf</external_url>
-  </link>
-</dmsf_links>
+<dmsf>
+  <dmsf_folders total_count="18" type="array">
+    <folder>
+      <id>8</id>
+      <title>General requests on a bug tracking system</title>
+    </folder>
+    <folder>
+      <id>9</id>
+      <title>Kontron Development Platform analysis</title>
+     </folder>
+  </dmsf_folders>
+  <dmsf_files total_count="5" type="array">
+    <file>
+      <id>17190</id>
+      <name>cech.pdf</name>
+    </file>
+    <file>
+      <id>17206</id>
+      <name>my_account.png</name>
+    </file>
+  </dmsf_files>
+  <dmsf_links total_count="3" type="array">
+    <link>
+     <id>1</id>
+     <name>file_link</name>
+     <target_type>DmsfFile</target_type>
+     <target_id>123</target_id>
+     <target_project_id>12</target_project_id>
+    </link>
+    <link>
+     <id>2</id>
+     <name>folder_link</name>
+     <target_type>DmsfFolder</target_type>
+     <target_id>23</target_id>
+     <target_project_id>12</target_project_id>
+    </link>
+    <link>
+     <id>22</id>
+     <name></name>
+     <target_type>DmsfUrl</target_type>
+     <target_id/>
+     <target_project_id>12</target_project_id>
+     <external_url>https://github.com/danmunn/redmine_dmsf</external_url>
+    </link>
+  </dmsf_links>
+</dmsf>
 ```
 ### Get a document
 
