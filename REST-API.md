@@ -146,6 +146,35 @@ Result:
 
 ```
 
+### Update a folder
+
+**iputs**: project id, folder id, parametrs to change
+
+**outputs**: folder id or validation errors if any
+
+Query:
+
+`POST --data "@folder.xml" //projects/12/dmsf/save.xml?folder_id=1`
+
+_folder.xml_
+```xml
+ <?xml version="1.0" encoding="utf-8" ?>
+   <dmsf_folder>
+     <title>rest_api</title>
+     <description>A folder updated via REST API</description>
+   </dmsf_folder>
+```
+Result:
+
+```xml
+ <?xml version="1.0" encoding="UTF-8"?>
+   <dmsf_folder>
+     <id>1</id>
+     <title>rest_api</title>
+     <description>A folder updated via REST API</description>
+   </dmsf_folder>
+```
+
 ### Upload a document into a given folder or the root folder
 
 #### Upload
