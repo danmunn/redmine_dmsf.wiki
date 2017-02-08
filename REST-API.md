@@ -87,6 +87,7 @@ Response:
 Query:
 
 `GET //projects/12/dmsf.xml?folder_title=folder1 (by folder name)`
+
 `GET //projects/12/dmsf.xml?folder_id=1 (by folder_id)`
 
 Response:
