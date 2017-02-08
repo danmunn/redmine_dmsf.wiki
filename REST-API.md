@@ -23,9 +23,9 @@ BOTH _XML_ and _JSON_ formats are supported. Just replace _.xml_ with _.json_.
 
 Query:
 
-`GET //projects/12/dmsf.xml` (the root folder)
+`GET /projects/12/dmsf.xml` (the root folder)
 
-`GET //projects/12/dmsf.xml?folder_id=51` (a sub-folder)
+`GET /projects/12/dmsf.xml?folder_id=51` (a sub-folder)
 
 Response:
 
@@ -86,8 +86,8 @@ Response:
 
 Query:
 
-`GET //projects/12/dmsf.xml?folder_title=folder1 (by folder name)
-`GET //projects/12/dmsf.xml?folder_id=1 (by folder_id)
+`GET //projects/12/dmsf.xml?folder_title=folder1 (by folder name)`
+`GET //projects/12/dmsf.xml?folder_id=1 (by folder_id)`
 
 Response:
 
