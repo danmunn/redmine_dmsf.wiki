@@ -8,7 +8,7 @@ DMSF REST API is an interface to access DMSF data from other aplications.
 2. Get a document
 4. Create a folder
 5. Update a folder
-6. Find a folder by its name
+6. Find a folder by its name or id
 7. Upload a document into a given folder or the root folder
 
 ## Description
