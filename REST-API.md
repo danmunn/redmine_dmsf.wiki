@@ -139,7 +139,11 @@ Result:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<errors type="array"></errors>
+<dmsf_folder>
+  <id>8</id>
+  <title>rest_api</title>
+</dmsf_folder>
+
 ```
 
 ### Upload a document into a given folder or the root folder
