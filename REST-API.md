@@ -78,6 +78,38 @@ Response:
   </dmsf_links>
 </dmsf>
 ```
+### List of documents in a folder found by name or id
+
+**iputs**: [folder id, folder name]
+
+**outputs**: list of sub-folders, files and links, found folder
+
+Query:
+
+`GET //projects/12/dmsf.xml?folder_title=folder1 (by folder name)
+`GET //projects/12/dmsf.xml?folder_id=1 (by folder_id)
+
+Response:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<dmsf>
+  <dmsf_folders total_count="1" type="array">
+  <folder>
+    <id>2</id>
+    <title>folder2</title>
+  </folder>
+  </dmsf_folders>
+  <dmsf_files total_count="0" type="array">
+  </dmsf_files>
+  <dmsf_links total_count="0" type="array">
+  </dmsf_links>
+  <found_folder>
+    <id>1</id>
+    <title>folder1</title>
+  </found_folder>
+</dmsf>
+```
 ### Get a document
 
 The method return all document details.
