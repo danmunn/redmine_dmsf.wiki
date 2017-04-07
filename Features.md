@@ -1,4 +1,4 @@
-# Features asdf
+# Features
 
 * Directory structure
 * Document versioning/revision history
