@@ -253,7 +253,13 @@ Query:
     <title>cat.gif</title>
     <description>REST API</description>
     <comment>From API</comment>
+    <!-- For an automatic version: -->
     <version/>
+    <!-- or for a custom version: -->
+    <version>3</version> <!-- It must be 3 (Custom version) -->
+    <custom_version_major>2</custom_version_major> <!-- Major version -->
+    <custom_version_minor>4</custom_version_minor> <!-- Minor version -->   
+    <!-- End of version -->
     <token>15817.c49f68ff81b552d315927df2e27df506</token>
   </uploaded_file>
 </attachments>
