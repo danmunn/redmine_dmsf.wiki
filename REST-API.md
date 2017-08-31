@@ -117,7 +117,7 @@ The method return all document details.
 
 **iputs**: document id
 
-**outputs**: document's properties(id, name, version, project_id, dmsf_folder_id) and download URL(content_url)
+**outputs**: document's properties(id, name, project_id, dmsf_folder_id, version, mime_type, digest, size, description) and download URL(content_url)
 
 #### Document details
 
@@ -134,6 +134,10 @@ Response:
   <name>Rakefile</name>
   <project_id>12</project_id>
   <version>0.1</version>
+  <digest>b6a8aca6b9ea2bc0e27add05286379aa</digest>
+  <mime_type>text/plain</mime_type>
+  <size>4096</size>
+  <description>This is my test file</description>
   <content_url>http://localhost:3000/dmsf/files/17216/download</content_url>
 </file>
 ```
