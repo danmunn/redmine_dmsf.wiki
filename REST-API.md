@@ -252,7 +252,6 @@ Query:
 <attachments>
   <folder_id/>
   <uploaded_file>
-    <disk_filename>cat.gif</disk_filename>
     <name>cat.gif</name>
     <title>cat.gif</title>
     <description>REST API</description>
