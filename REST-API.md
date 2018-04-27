@@ -10,12 +10,14 @@ DMSF REST API is an interface to access DMSF data from other aplications.
 5. Update a folder
 6. Find a folder by its name or id
 7. Upload a document into a given folder or the root folder
+8. Delete a folder
+9. Delete a document
 
 ## Description
 
 BOTH _XML_ and _JSON_ formats are supported. Just replace _.xml_ with _.json_.
 
-### List of documents in a given folder or the root folder
+### 1. List of documents in a given folder or the root folder
 
 **iputs**: project id, [folder id]
 
@@ -111,7 +113,7 @@ Response:
   </found_folder>
 </dmsf>
 ```
-### Get a document
+### 2. Get a document
 
 The method return all document details.
 
@@ -153,7 +155,7 @@ Response:
 The file itself as a binary stream
 ```
 
-### Create a folder
+### 3. Create a folder
 
 **iputs**: project id, parent folder id, name
 
@@ -183,7 +185,7 @@ Result:
 
 ```
 
-### Update a folder
+### 4. Update a folder
 
 **iputs**: project id, folder id, parametrs to change
 
@@ -212,7 +214,7 @@ Result:
    </dmsf_folder>
 ```
 
-### Upload a document into a given folder or the root folder
+### 6. Upload a document into a given folder or the root folder
 
 #### Upload
 
@@ -279,6 +281,25 @@ Response:
   </file>
 </dmsf_files>
 ```
+### 7. Delete a folder
+
+**iputs**: project id, folder id, [commit]
+
+**outputs**:
+
+Query:
+
+`DELETE //projects/2387/dmsf/delete.xml?folder_id=13&commit=yes`
+
+### 8. Delete a file
+
+**iputs**: file id, [commit]
+
+**outputs**:
+
+Query:
+
+`DELETE //dmsf/files/196118.xml?commit=yes`
 
 ## Sample clients
 
