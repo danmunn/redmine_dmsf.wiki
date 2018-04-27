@@ -5,10 +5,10 @@ DMSF REST API is an interface to access DMSF data from other aplications.
 ## Supported operations
 
 1. List of documents in a given folder or the root folder
-2. Get a document
-3. Create a folder
-4. Update a folder
-5. Find a folder by its name or id
+2. Find a folder by its name or id
+3. Get a document
+4. Create a folder
+5. Update a folder
 6. Upload a document into a given folder or the root folder
 7. Delete a folder
 8. Delete a document
@@ -81,7 +81,7 @@ Response:
   </dmsf_links>
 </dmsf>
 ```
-### List of documents in a folder found by name or id
+### 2. List of documents in a folder found by name or id
 
 **iputs**: [folder id, folder name]
 
@@ -114,7 +114,7 @@ Response:
   </found_folder>
 </dmsf>
 ```
-### 2. Get a document
+### 3. Get a document
 
 The method return all document details.
 
@@ -156,7 +156,7 @@ Response:
 The file itself as a binary stream
 ```
 
-### 3. Create a folder
+### 4. Create a folder
 
 **iputs**: project id, parent folder id, name
 
@@ -185,8 +185,7 @@ Result:
 </dmsf_folder>
 
 ```
-
-### 4. Update a folder
+### 5. Update a folder
 
 **iputs**: project id, folder id, parametrs to change
 
@@ -355,7 +354,7 @@ class DmsfFile < ActiveResource::Base
   self.password = ARGV[1]
 end
 
-# 2. Get a document
+# 3. Get a document
 FILE_ID = 17216
 file = DmsfFile.find FILE_ID
 if file
@@ -372,7 +371,7 @@ end
 ### CURL
 
 ```bash
-# 2. Get a document
+# 3. Get a document
 curl -v -H "Content-Type: application/xml" -X GET -u ${1}:${2} http://localhost:3000/dmsf/files/17216.xml
 ```
 
