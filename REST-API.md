@@ -12,6 +12,7 @@ DMSF REST API is an interface to access DMSF data from other aplications.
 7. Upload a document into a given folder or the root folder
 8. Delete a folder
 9. Delete a document
+10. Create a link
 
 ## Description
 
@@ -301,6 +302,41 @@ Query:
 
 `DELETE //dmsf/files/196118.xml?commit=yes`
 
+### 10. Create a link
+
+**iputs**: project_id, type, [dmsf_file_id], target_project_id, target_folder_id, target_file_id, [external_url]
+  <name>test</name>
+</dmsf_link>
+
+**outputs**: link's id and title or validation errors if any
+
+Query:
+
+`POST --data "@link.xml" //projects/dmsf_links.xml`
+
+_link.xml_
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<dmsf_link>
+  <project_id>2387</project_id>
+  <type>link_from</type>
+  <dmsf_file_id></dmsf_file_id>
+  <target_project_id>2387</target_project_id>
+  <target_folder_id>Documents</target_folder_id>
+  <target_file_id>196119</target_file_id>
+  <external_url></external_url>
+  <name>test</name>
+</dmsf_link>
+```
+Result:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<dmsf_link>
+  <id>1243</id>
+  <title>test</title>
+</dmsf_link>
+```
 ## Sample clients
 
 ### Ruby
