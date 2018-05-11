@@ -20,7 +20,7 @@ BOTH _XML_ and _JSON_ formats are supported. Just replace _.xml_ with _.json_.
 
 ### 1. List of documents in a given folder or the root folder
 
-**iputs**: project id, [folder id]
+**iputs**: project id, [folder id], [offset], [limit]
 
 **outputs**: list of sub-folders, files and links
 
