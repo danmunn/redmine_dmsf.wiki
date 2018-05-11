@@ -30,6 +30,8 @@ Query:
 
 `GET /projects/12/dmsf.xml?folder_id=51` (a sub-folder)
 
+`GET /projects/12/dmsf.xml?offset=25&limit=25` (offset and limit)
+
 Response:
 
 ```xml
