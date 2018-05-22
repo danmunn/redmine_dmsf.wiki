@@ -76,7 +76,7 @@ h3. End of the process
 * If a document has been approved by all required approvers its state is changed to _Approved_ and it remains locked.
 * If the document has been rejected the state is changed to _Rejected_, the document is unlocked and a new revision must be uploaded and the approval workflow restarted.
 
-h2. Email notification
+h2. Email notifications
 
 * Notifications emails are distributed to all participants of the approval workflow, to the approval workflow owner and to other members of the project. No additional user settings of the email notifications are part of this specification. Each user can manage their notifications in their user profile the same way as for other modules such as issue tracking or news. E.g. if a user as a project member doesn’t want be informed about just approved documents, they changes their email notification setting to “Only for things I watch or I’m involved in”.
 * The emails always contain a link to the document or the folder that is the subject to approving.
