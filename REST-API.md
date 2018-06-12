@@ -293,7 +293,7 @@ Query:
 
 `DELETE //projects/2387/dmsf/delete.xml?folder_id=13&commit=yes`
 
-### 8. Delete a file
+### 8. Delete a document
 
 **iputs**: file id, [commit]
 
@@ -303,7 +303,7 @@ Query:
 
 `DELETE //dmsf/files/196118.xml?commit=yes`
 
-### 10. Create a link
+### 9. Create a link
 
 **iputs**: project_id, type, [dmsf_file_id], target_project_id, target_folder_id, target_file_id, [external_url]
   <name>test</name>
