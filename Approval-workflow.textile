@@ -57,8 +57,6 @@ h3. Assigning
  
 * Project and global approval workflows are available for assigning.
 
-!http://bbb.nfx.cz/images/workflow_new_revision.png(Workflow assigning)!
-
 * If an approval workflow is assigned the state is changed to _Draft_, the document of the folder is locked and it is not possible to change it.
 
 h3. Approving
