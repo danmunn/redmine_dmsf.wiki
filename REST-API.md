@@ -136,6 +136,7 @@ Response:
 <?xml version="1.0" encoding="UTF-8"?>
 <file>
   <id>17216</id>
+  <title>Rakefile</title>
   <name>Rakefile</name>
   <project_id>12</project_id>
   <version>0.1</version>
