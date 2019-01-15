@@ -134,37 +134,37 @@ Response:
 
 ```xml
  <?xml version="1.0" encoding="UTF-8"?>
-     <dmsf_file>
-       <id>1</id>
-       <title>Test File</title>
-       <name>test.txt</name>
-       <project_id>1</project_id>
-       <content_url>http://www.example.com/dmsf/files/1/download</content_url>
-      <dmsf_file_revisions type="array">        
-         <dmsf_file_revision>
-           <id>1</id>
-           <source_dmsf_file_revision_id/>
-           <name>test.txt</name>
-           <content_url>http://www.example.com/dmsf/files/1/view?download=1</content_url>
-           <size>4</size>
-           <mime_type>text/plain</mime_type>
-           <title>Test File</title>
-           <description>Some file :-)</description>
-           <workflow>1</workflow>
-           <version>1.0</version>
-           <comment/>
-           <user_id>1</user_id>
-           <created_at>2017-04-18T12:52:27Z</created_at>
-           <updated_at>2019-01-15T15:56:15Z</updated_at>
-           <dmsf_workflow_id/>
-           <dmsf_workflow_assigned_by>1</dmsf_workflow_assigned_by>
-           <dmsf_workflow_assigned_at/>
-           <dmsf_workflow_started_by>1</dmsf_workflow_started_by>
-           <dmsf_workflow_started_at/>
-           <digest>81dc9bdb52d04dc20036dbd8313ed055</digest>
-         </dmsf_file_revision>
-       </dmsf_file_revisions>
-     </dmsf_file>
+ <dmsf_file>
+   <id>1</id>
+   <title>Test File</title>
+   <name>test.txt</name>
+   <project_id>1</project_id>
+   <content_url>http://www.example.com/dmsf/files/1/download</content_url>
+   <dmsf_file_revisions type="array">        
+     <dmsf_file_revision>
+     <id>1</id>
+     <source_dmsf_file_revision_id/>
+     <name>test.txt</name>
+     <content_url>http://www.example.com/dmsf/files/1/view?download=1</content_url>
+     <size>4</size>
+     <mime_type>text/plain</mime_type>
+     <title>Test File</title>
+     <description>Some file :-)</description>
+     <workflow>1</workflow>
+     <version>1.0</version>
+     <comment/>
+     <user_id>1</user_id>
+     <created_at>2017-04-18T12:52:27Z</created_at>
+     <updated_at>2019-01-15T15:56:15Z</updated_at>
+     <dmsf_workflow_id/>
+     <dmsf_workflow_assigned_by>1</dmsf_workflow_assigned_by>
+     <dmsf_workflow_assigned_at/>
+     <dmsf_workflow_started_by>1</dmsf_workflow_started_by>
+     <dmsf_workflow_started_at/>
+     <digest>81dc9bdb52d04dc20036dbd8313ed055</digest>
+   </dmsf_file_revision>
+ </dmsf_file_revisions>
+</dmsf_file>
 ```
 #### Document content
 
