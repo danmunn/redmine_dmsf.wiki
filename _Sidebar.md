@@ -18,4 +18,4 @@
 
 [[Specification]]
 
-[[Xapian bindings]]
+[[Xapian tools and bindings]]
