@@ -17,3 +17,5 @@
 [[Usage / In-Depth Documentation]]
 
 [[Specification]]
+
+[[Xapian bindings]]
