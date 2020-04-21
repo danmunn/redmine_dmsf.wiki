@@ -2,4 +2,6 @@
 
 [[Document links]]
 
+[[Permissions]]
+
 [[ REST API]]
