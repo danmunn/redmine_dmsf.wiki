@@ -9,7 +9,9 @@ With this permission is the user allowed change their own settings of DMS in pro
 ### View documents 										
 Without this permission, the user will see a list of documents but won't be able to view, download or send them by email. They won't see neither document's thumbnails not approval workflow log.
 ### Email documents 						
-It allows to send documents by email.				
+It allows to send documents by email.		
+
+\* Requires View documents.		
 ### Folder manipulation 	
 Without this permission, the user won't be allowed to do any active operations with folders such as create, edit, lock, unlock, delete, restore, notifications on/off, copy and move. DMS will be read only for such a user.									
 ### File manipulation 		
