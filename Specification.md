@@ -2,6 +2,6 @@
 
 [[Document links]]
 
-[[Permissions]]
+[[DMS Permissions]]
 
-[[ REST API]]
+[[REST API]]
