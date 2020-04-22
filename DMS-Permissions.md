@@ -1,3 +1,5 @@
+Here is a list of all DMSF permisions available in Redmine's **Administration** under **Roles and Permissions**. They are grouped under _DMS_.
+
 ### View downloads in Activity stream 										
 It allows users to see each document download in the activity stream.
 ### View revisions in Activity stream 					
