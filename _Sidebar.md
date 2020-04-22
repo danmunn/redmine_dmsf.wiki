@@ -4,15 +4,7 @@
 
 [[Features and screenshots|Features]]
 
-[[Compatibility and Dependencies]]
-
-[[Installation (without Xapian)]]
-
-[[Installation (with Xapian)]]
-
 [[Migrating from Documents to DMSF]]
-
-[[Referencing DMSF Documents]]
 
 [[Usage / In-Depth Documentation]]
 
