@@ -37,50 +37,39 @@ Response:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <dmsf>
-  <dmsf_folders total_count="18" type="array">
-    <folder>
+  <dmsf_nodes total_count="5" type="array">
+    <node>
       <id>8</id>
       <title>General requests on a bug tracking system</title>
-    </folder>
-    <folder>
-      <id>9</id>
-      <title>Kontron Development Platform analysis</title>
-     </folder>
-  </dmsf_folders>
-  <dmsf_files total_count="5" type="array">
-    <file>
+      <type>folder</type>
+    </node>
+    <node>
       <id>17190</id>
-      <name>cech.pdf</name>
-    </file>
-    <file>
-      <id>17206</id>
-      <name>my_account.png</name>
-    </file>
-  </dmsf_files>
-  <dmsf_links total_count="3" type="array">
-    <link>
+      <title>Cech</title>
+      <type>file</type>
+      <filename>cech.pdf</filename>
+    </node>
+    <node>
      <id>1</id>
-     <name>file_link</name>
-     <target_type>DmsfFile</target_type>
+     <title>File link</title>
+     <type>file-link</type>
      <target_id>123</target_id>
      <target_project_id>12</target_project_id>
-    </link>
-    <link>
+    </node>
+    <node>
      <id>2</id>
-     <name>folder_link</name>
-     <target_type>DmsfFolder</target_type>
+     <title>Folder link</title>
+     <type>folder-link</type>
      <target_id>23</target_id>
      <target_project_id>12</target_project_id>
-    </link>
-    <link>
+    </node>
+    <node>
      <id>22</id>
-     <name></name>
-     <target_type>DmsfUrl</target_type>
-     <target_id/>
-     <target_project_id>12</target_project_id>
-     <external_url>https://github.com/danmunn/redmine_dmsf</external_url>
-    </link>
-  </dmsf_links>
+     <title>URL link</title>
+     <type>url-link</type>
+     <filename>https://github.com/danmunn/redmine_dmsf</filename>
+    </node>
+  </dmsf_nodes>
 </dmsf>
 ```
 ### 2. List of documents in a folder found by name or id
@@ -100,20 +89,17 @@ Response:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <dmsf>
-  <dmsf_folders total_count="1" type="array">
-  <folder>
+  <dmsf_nodes total_count="2" type="array">
+  <node>
     <id>2</id>
     <title>folder2</title>
-  </folder>
-  </dmsf_folders>
-  <dmsf_files total_count="0" type="array">
-  </dmsf_files>
-  <dmsf_links total_count="0" type="array">
-  </dmsf_links>
-  <found_folder>
+    <type>dmsf-folder</type>
+  </node>
+  <node>
     <id>1</id>
     <title>folder1</title>
-  </found_folder>
+    <type>dmsf-folder</type>
+  </node>
 </dmsf>
 ```
 ### 3. Get a document
