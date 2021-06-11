@@ -10,9 +10,10 @@ DMSF REST API is an interface to access DMSF data from other aplications.
 4. Create a folder
 5. Update a folder
 6. Upload a document into a given folder or the root folder
-7. Delete a folder
-8. Delete a document
-9. Create a link
+7. Create a revision
+8. Delete a folder
+9. Delete a document
+10. Create a link
 
 ## Description
 
@@ -310,7 +311,38 @@ Response:
   </file>
 </dmsf_files>
 ```
-### 7. Delete a folder
+### 7. Create a revision
+
+**iputs**: file id and revision
+
+**outputs**: revision id
+
+`POST --data "@revision.xml" //dmsf/files//123/revision/create.xml`
+
+_revision.xml_
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<dmsf_file_revision>
+	<title>test</title>
+	<name>test.sql</name>
+	<description>SQL script</description>
+	<comment>REST API</comment>
+	<custom_field_values>
+		<custom_field_value1>Validation</custom_field_value1>
+	</custom_field_values>
+</dmsf_file_revision>
+
+```
+Response:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<revision>
+  <id>293566</id>
+</revision>
+```
+
+### 8. Delete a folder
 
 **iputs**: project id, folder id, [commit]
 
@@ -320,7 +352,7 @@ Query:
 
 `DELETE //projects/2387/dmsf/delete.xml?folder_id=13&commit=yes`
 
-### 8. Delete a document
+### 9. Delete a document
 
 **iputs**: file id, [commit]
 
@@ -330,7 +362,7 @@ Query:
 
 `DELETE //dmsf/files/196118.xml?commit=yes`
 
-### 9. Create a link
+### 10. Create a link
 
 **iputs**: project_id, type, [dmsf_file_id], target_project_id, target_folder_id, target_file_id, [external_url]
   <name>test</name>
