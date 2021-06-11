@@ -337,9 +337,9 @@ Response:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<revision>
+<dmsf_file_revision>
   <id>293566</id>
-</revision>
+</dmsf_file_revision>
 ```
 
 ### 8. Delete a folder
