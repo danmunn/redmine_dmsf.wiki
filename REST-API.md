@@ -182,6 +182,7 @@ _folder.xml_
   <title>rest_api</title>
   <description>A folder created via REST API</description>
   <dmsf_folder_id/>
+  <system/>
 </dmsf_folder>
 ```
 Result:
