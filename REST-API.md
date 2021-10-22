@@ -5,15 +5,20 @@ DMSF REST API is an interface to access DMSF data from other aplications.
 ## Supported operations
 
 1. List of documents in a given folder or the root folder
-2. Find a folder by its name or id
-3. Get a document
-4. Create a folder
-5. Update a folder
-6. Upload a document into a given folder or the root folder
-7. Create a revision
-8. Delete a folder
-9. Delete a document
-10. Create a link
+2. Get a document
+3. Upload a document into a given folder or the root folder
+4. Create a new revision
+5. Copy a document
+6. Move a document
+7. Delete a document
+8. Create a folder
+9. List folder content & check folder existence (by folder title)
+10. List folder content & check folder existence (by folder id)
+11. Update a folder
+12. Copy a folder
+13. Move a folder
+14. Delete a folder
+15. Create a symbolic link
 
 ## Description
 
@@ -73,7 +78,7 @@ Response:
   </dmsf_nodes>
 </dmsf>
 ```
-### 2. List of documents in a folder found by name or id
+### 1.1 List of documents in a folder found by name or id
 
 **iputs**: [folder id, folder name]
 
@@ -103,7 +108,7 @@ Response:
   </node>
 </dmsf>
 ```
-### 3. Get a document
+### 2. Get a document
 
 The method return all document details.
 
@@ -165,66 +170,7 @@ Response:
 The file itself as a binary stream
 ```
 
-### 4. Create a folder
-
-**iputs**: project id, parent folder id, name
-
-**outputs**: folder id or validation errors if any
-
-Query:
-
-`POST --data "@folder.xml" //projects/12/dmsf/create.xml`
-
-_folder.xml_
-```xml
-<?xml version="1.0" encoding="utf-8" ?>
-<dmsf_folder>
-  <title>rest_api</title>
-  <description>A folder created via REST API</description>
-  <dmsf_folder_id/>
-  <system/>
-</dmsf_folder>
-```
-Result:
-
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<dmsf_folder>
-  <id>8</id>
-  <title>rest_api</title>
-</dmsf_folder>
-
-```
-### 5. Update a folder
-
-**iputs**: project id, folder id, parametrs to change
-
-**outputs**: folder id or validation errors if any
-
-Query:
-
-`POST --data "@folder.xml" //projects/12/dmsf/save.xml?folder_id=1`
-
-_folder.xml_
-```xml
- <?xml version="1.0" encoding="utf-8" ?>
-   <dmsf_folder>
-     <title>rest_api</title>
-     <description>A folder updated via REST API</description>
-   </dmsf_folder>
-```
-Result:
-
-```xml
- <?xml version="1.0" encoding="UTF-8"?>
-   <dmsf_folder>
-     <id>1</id>
-     <title>rest_api</title>
-     <description>A folder updated via REST API</description>
-   </dmsf_folder>
-```
-
-### 6. Upload a document into a given folder or the root folder
+### 3. Upload a document into a given folder or the root folder
 
 #### Upload
 
@@ -312,7 +258,7 @@ Response:
   </file>
 </dmsf_files>
 ```
-### 7. Create a revision
+### 4. Create a revision
 
 **iputs**: file id and revision
 
@@ -343,17 +289,39 @@ Response:
 </dmsf_file_revision>
 ```
 
-### 8. Delete a folder
+### 5. Copy a document
 
-**iputs**: project id, folder id, [commit]
+**iputs**: file id
 
-**outputs**:
+`POST --data "@file_or_folder.xml" //dmsf/files//123/copy/copy.xml`
 
-Query:
+_file_or_folder.xml_
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<dmsf_file_or_folder>
+	<target_project_id>1</target_project_id>
+	<target_folder_id>1</target_folder_id>
+</dmsf_file_or_folder>
 
-`DELETE //projects/2387/dmsf/delete.xml?folder_id=13&commit=yes`
+```
 
-### 9. Delete a document
+### 6. Move a document
+
+**iputs**: file id
+
+`POST --data "@file_or_folder.xml" //dmsf/files//123/copy/move.xml`
+
+_file_or_folder.xml_
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<dmsf_file_or_folder>
+	<target_project_id>1</target_project_id>
+	<target_folder_id>1</target_folder_id>
+</dmsf_file_or_folder>
+
+```
+
+### 7. Delete a document
 
 **iputs**: file id, [commit]
 
@@ -363,7 +331,153 @@ Query:
 
 `DELETE //dmsf/files/196118.xml?commit=yes`
 
-### 10. Create a link
+
+### 8. Create a folder
+
+**iputs**: project id, parent folder id, name
+
+**outputs**: folder id or validation errors if any
+
+Query:
+
+`POST --data "@folder.xml" //projects/12/dmsf/create.xml`
+
+_folder.xml_
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<dmsf_folder>
+  <title>rest_api</title>
+  <description>A folder created via REST API</description>
+  <dmsf_folder_id/>
+  <system/>
+</dmsf_folder>
+```
+Result:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<dmsf_folder>
+  <id>8</id>
+  <title>rest_api</title>
+</dmsf_folder>
+
+```
+
+### 9. List folder content & check folder existence (by folder title)
+
+**iputs**: project id, parent folder id, folder title
+
+**outputs**: folder id or 404 - Not Found
+
+Query:
+
+`GET //projects/12/dmsf?folder_title=Title`
+
+Result:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<dmsf>
+  <found_folder>
+    <id>8</id>
+    <title>Title</title>
+  <found_folder>
+</dmsf>
+
+### 10. List folder content & check folder existence (by folder id)
+**iputs**: project id, parent folder id, folder id
+
+**outputs**: folder id or 404 - Not Found
+
+Query:
+
+`GET //projects/12/dmsf?folder_id=8`
+
+Result:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<dmsf>
+  <found_folder>
+    <id>8</id>
+    <title>Title</title>
+  <found_folder>
+</dmsf>
+
+```
+
+### 11. Update a folder
+
+**iputs**: project id, folder id, parametrs to change
+
+**outputs**: folder id or validation errors if any
+
+Query:
+
+`POST --data "@folder.xml" //projects/12/dmsf/save.xml?folder_id=1`
+
+_folder.xml_
+```xml
+ <?xml version="1.0" encoding="utf-8" ?>
+   <dmsf_folder>
+     <title>rest_api</title>
+     <description>A folder updated via REST API</description>
+   </dmsf_folder>
+```
+Result:
+
+```xml
+ <?xml version="1.0" encoding="UTF-8"?>
+   <dmsf_folder>
+     <id>1</id>
+     <title>rest_api</title>
+     <description>A folder updated via REST API</description>
+   </dmsf_folder>
+```
+
+### 12. Copy a folder
+
+**iputs**: folder id
+
+`POST --data "@file_or_folder.xml" //dmsf/folders//123/copy/copy.xml`
+
+_file_or_folder.xml_
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<dmsf_file_or_folder>
+	<target_project_id>1</target_project_id>
+	<target_folder_id>1</target_folder_id>
+</dmsf_file_or_folder>
+
+```
+
+### 13. Move a folder
+
+**iputs**: folder id
+
+`POST --data "@file_or_folder.xml" //dmsf/folders//123/copy/move.xml`
+
+_file_or_folder.xml_
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<dmsf_file_or_folder>
+	<target_project_id>1</target_project_id>
+	<target_folder_id>1</target_folder_id>
+</dmsf_file_or_folder>
+
+```
+
+### 14. Delete a folder
+
+**iputs**: project id, folder id, [commit]
+
+**outputs**:
+
+Query:
+
+`DELETE //projects/2387/dmsf/delete.xml?folder_id=13&commit=yes`
+
+### 15. Create a symbolic link
 
 **iputs**: project_id, type, [dmsf_file_id], target_project_id, target_folder_id, target_file_id, [external_url]
   <name>test</name>
@@ -398,6 +512,7 @@ Result:
   <title>test</title>
 </dmsf_link>
 ```
+
 ## Sample clients
 
 ### Ruby
