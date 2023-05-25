@@ -208,23 +208,20 @@ Query:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <attachments>
-  <folder_id/>
+  <folder_id>6118</folder_id>
   <uploaded_file>
     <name>cat.gif</name>
-    <title>cat.gif</title>
+    <title>cat</title>
+    <!-- Optional -->
     <description>REST API</description>
     <comment>From API</comment>
-    <!-- For an automatic version: -->
-    <version/>
-    <!-- or for a custom version: -->
-    <version>3</version> <!-- It must be 3 (Custom version) -->
-    <custom_version_major>2</custom_version_major> <!-- Major version -->
-    <custom_version_minor>4</custom_version_minor> <!-- Minor version -->   
-    <!-- End of version -->
-    <token>15817.c49f68ff81b552d315927df2e27df506</token>
+    <version_major>A</version_major>
+    <version_minor>1</version_minor>
+    <version_patch>0</version_patch>
+    <!-- End of optional -->
+    <token>15838.c49f68ff81b552d315927df2e27df506</token>
   </uploaded_file>
 </attachments>
-
 ```
 
 In order to write custom fields, user the following syntax:
