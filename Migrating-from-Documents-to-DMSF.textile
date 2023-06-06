@@ -19,6 +19,6 @@ h2. These options can be used in the rake task
 
 h2. Test the conversion on a project called "test"
 
-@rake redmine:dmsf_convert_documents project=test dry=true RAILS_ENV="production"@
+@rake redmine:dmsf_convert_documents project=test dry=1 RAILS_ENV="production"@
 
 *Again: Backup your current content before you try to migrate documents!*
