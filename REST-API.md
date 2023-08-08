@@ -255,7 +255,7 @@ Response:
   </file>
 </dmsf_files>
 ```
-### 4. Create a revision
+### 4. Create a new revision
 
 **iputs**: file id and revision
 
@@ -285,6 +285,8 @@ Response:
   <id>293566</id>
 </dmsf_file_revision>
 ```
+
+> You can create a new revision of an existing document by uploading a file with the same filename too.
 
 ### 5. Copy a document
 
