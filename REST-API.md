@@ -8,17 +8,20 @@ DMSF REST API is an interface to access DMSF data from other aplications.
 2. Get a document
 3. Upload a document into a given folder or the root folder
 4. Create a new revision
-5. Copy a document
-6. Move a document
-7. Delete a document
-8. Create a folder
-9. List folder content & check folder existence (by folder title)
-10. List folder content & check folder existence (by folder id)
-11. Update a folder
-12. Copy a folder
-13. Move a folder
-14. Delete a folder
-15. Create a symbolic link
+5. Entries operations
+5.1 Copy
+5.2 Move
+5.3 Download
+5.4 Delete
+6. Delete a document
+7. Create a folder
+8. List folder content & check folder existence (by folder title)
+9. List folder content & check folder existence (by folder id)
+10. Update a folder
+11. Copy a folder
+12. Move a folder
+13. Delete a folder
+14. Create a symbolic link
 
 ## Description
 
@@ -288,39 +291,51 @@ Response:
 
 > You can create a new revision of an existing document by uploading a file with the same filename too.
 
-### 5. Copy a document
+### 5. Entries operations
 
-**iputs**: file id
+#### 5.1 Copy
 
-`POST --data "@file_or_folder.xml" //dmsf/files//123/copy/copy.xml`
+**iputs**: file/folders ids of entries to copy, target project and target folder
 
-_file_or_folder.xml_
+`POST --data "@entries.xml" //dmsf/projects/1/dmsf//entries.xml?ids[]=file-254566&copy_entries=true"`
+
+_entries.xml_
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
-<dmsf_file_or_folder>
-	<target_project_id>1</target_project_id>
-	<target_folder_id>1</target_folder_id>
-</dmsf_file_or_folder>
-
+<dmsf_entries>
+  <target_project_id>3342</target_project_id>
+  <target_folder_id>58659</target_folder_id>
+</dmsf_entries>
 ```
 
-### 6. Move a document
+#### 5.2 Move
 
-**iputs**: file id
+**iputs**: file/folders ids of entries to move, target project and target folder
 
-`POST --data "@file_or_folder.xml" //dmsf/files//123/copy/move.xml`
+`POST --data "@entries.xml" //dmsf/projects/1/dmsf//entries.xml?ids[]=file-254566&move_entries=true"`
 
-_file_or_folder.xml_
+_entries.xml_
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
-<dmsf_file_or_folder>
-	<target_project_id>1</target_project_id>
-	<target_folder_id>1</target_folder_id>
-</dmsf_file_or_folder>
-
+<dmsf_entries>
+  <target_project_id>3342</target_project_id>
+  <target_folder_id>58659</target_folder_id>
+</dmsf_entries>
 ```
 
-### 7. Delete a document
+#### 5.3 Download
+
+**iputs**: file/folders ids
+
+`POST --data "" //dmsf/projects/1/dmsf//entries.xml?ids[]=file-254566"`
+
+#### 5.4 Delete
+
+**iputs**: file/folders ids
+
+`POST --data "" //dmsf/projects/1/dmsf//entries.xml?ids[]=file-254566&delete_entries=true"`
+
+### 6. Delete a document
 
 **iputs**: file id, [commit]
 
@@ -331,7 +346,7 @@ Query:
 `DELETE //dmsf/files/196118.xml?commit=yes`
 
 
-### 8. Create a folder
+### 7. Create a folder
 
 **iputs**: project id, parent folder id, name
 
@@ -362,7 +377,7 @@ Result:
 
 ```
 
-### 9. List folder content & check folder existence (by folder title)
+### 8. List folder content & check folder existence (by folder title)
 
 **iputs**: project id, parent folder id, folder title
 
@@ -383,7 +398,7 @@ Result:
   <found_folder>
 </dmsf>
 
-### 10. List folder content & check folder existence (by folder id)
+### 9. List folder content & check folder existence (by folder id)
 **iputs**: project id, parent folder id, folder id
 
 **outputs**: folder id or 404 - Not Found
@@ -405,7 +420,7 @@ Result:
 
 ```
 
-### 11. Update a folder
+### 10. Update a folder
 
 **iputs**: project id, folder id, parametrs to change
 
@@ -434,7 +449,7 @@ Result:
    </dmsf_folder>
 ```
 
-### 12. Copy a folder
+### 11. Copy a folder
 
 **iputs**: folder id
 
@@ -450,7 +465,7 @@ _file_or_folder.xml_
 
 ```
 
-### 13. Move a folder
+### 12. Move a folder
 
 **iputs**: folder id
 
@@ -466,7 +481,7 @@ _file_or_folder.xml_
 
 ```
 
-### 14. Delete a folder
+### 13. Delete a folder
 
 **iputs**: project id, folder id, [commit]
 
@@ -476,7 +491,7 @@ Query:
 
 `DELETE //projects/2387/dmsf/delete.xml?folder_id=13&commit=yes`
 
-### 15. Create a symbolic link
+### 14. Create a symbolic link
 
 **iputs**: project_id, type, [dmsf_file_id], target_project_id, target_folder_id, target_file_id, [external_url]
   <name>test</name>
