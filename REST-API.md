@@ -232,20 +232,12 @@ In order to write custom fields, user the following syntax:
 ```xml
 <custom_field_values>
   <value1>Design</value1>
-  <value2>Design</value2>
+  <value2>Prototype</value2>
   ....
 </custom_field_values>
 ```
-
-The custom values are assigned in the order writen in XML. So you can omit e.g. the first custom field and write only the second one. In such case try this:
-
-```xml
-<custom_field_values>
-  <value1></value1>
-  <value2>Design</value2>
-   ....
-</custom_field_values>
-```
+The tag format is as follows: `<{Whatever_tag_name}{Custom field ID}>`.
+So the tag name must contain ID of the corresponding custom field.
 
 Response:
 
